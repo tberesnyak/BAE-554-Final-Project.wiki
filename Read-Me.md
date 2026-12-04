@@ -1,8 +1,8 @@
 # Equipment and Process Monitoring Agent
 
-**BAE 554 Final Project · Fall 2026 · Author name not provided**
+**BAE 554 Final Project · Fall 2026 · Tom Beresnyak**
 
-An advisory agent for operators reviewing timestamped equipment sensor snapshots with Hermes, local Qwen3.5:4B, and a deterministic Python analyzer.
+An advisory agent for operators reviewing timestamped equipment sensor snapshots with Hermes, local Qwen3.5:4B, and a Python analyzer.
 
 ---
 
